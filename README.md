@@ -60,4 +60,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ## Author
-Made by [고윤후]([LICENSE](https://github.com/mathloxer/CAU-AID-Class)).
+Made by [고윤후](https://github.com/mathloxer/CAU-AID-Class).
